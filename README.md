@@ -10,7 +10,7 @@ I am using this repository to improve my Java fundamentals and build a strong fo
 
 ## 📂 Repository Structure
 
-
+```text
 Java-Practice/
 │
 ├── 01-Basics/

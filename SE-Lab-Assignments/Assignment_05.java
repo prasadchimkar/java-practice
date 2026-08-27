@@ -1,120 +1,57 @@
-class Staff_member
+class Staff_member {
 
-{
+    String name;
+    String department;
 
-String name;
+    Staff_member(String name, String department) {
+        this.name = name;
+        this.department = department;
+    }
 
-String department;
-
-Staff_member(String name,String department)
-
-{
-
-this.name=name;
-
-this.department=department;
-
+    void display_role() {
+        System.out.println("Name = " + name);
+        System.out.println("Department = " + department);
+    }
 }
 
-void display_role()
+class Professor extends Staff_member {
 
-{
+    Professor(String name, String department) {
+        super(name, department);
+    }
 
-System.out.println("name="+name);
-
-System.out.println("department="+department);
-
-} 
-
+    void display_role() {
+        System.out.println("Professor:");
+        System.out.println("Name = " + name);
+        System.out.println("Department = " + department);
+    }
 }
 
-class Professor extends Staff_member
+class Administrator extends Staff_member {
 
-{
+    Administrator(String name, String department) {
+        super(name, department);
+    }
 
-Professor(String name,String department)
-
-{
-
-super(name,department);
-
+    void display_role() {
+        System.out.println("Administrator:");
+        System.out.println("Name = " + name);
+        System.out.println("Department = " + department);
+    }
 }
 
-void display_role()
+class Sample_staff {
 
-{
+    public static void main(String[] args) {
 
-System.out.println("professor:");
+        Staff_member S1 = new Staff_member("Rahul", "Computer");
 
-System.out.println("name="+name);
+        Staff_member S2 = new Professor("Chetan", "Computer");
 
-System.out.println("department="+department); Admnistrator(String name,String department)
+        Staff_member S3 = new Administrator("Aditya", "Administration");
 
-{
-
-super(name,department);
-
+        S1.display_role();
+        S2.display_role();
+        S3.display_role();
+    }
 }
-
-void display_role()
-
-{
-
-System.out.println("administrator:");
-
-System.out.println("name="+name);
-
-System.out.println("department="+department);
-
-}
-
-}
-
-class Librarian extends Staff_member
-
-{
-
-Librarian(String name,String departemnt)
-
-{
-
-super(name,departemnt);
-
-}
-
-void display_role()
-
-{
-
-System.out.println("librarian:");
-
-System.out.println("name="+name);
-
-System.out.println("department="+department);
-
-}
-
-}
-
-class Sample_staff
-
-{
-
-public static void main(String[]args)
-
-{
-
-Staff_member S1=new Professor("MR.Prasad","CS");
-
-Staff_member S2=new Admnistrator("MR.Aditya","Admission");
-
-Staff_member S3=new Librarian("MR.Aryan","Library"); S1.display_role();
-
-S2.display_role();
-
-S3.display_role();
-
-}
-
-}
-

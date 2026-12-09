@@ -16,10 +16,11 @@ It includes:
 
 I will keep updating this repository as I learn new Java concepts.
 
+## 📂 Repository Structure
+```text
 📂 Repository Structure
 
 java-practice/
-│
 ├── Basic/
 │   ├── Program1.java
 │   └── Program2.java
@@ -42,6 +43,7 @@ java-practice/
 │   └── Assignment15.java
 │
 └── README.md
+```
 
 📚 Repository Contents
 

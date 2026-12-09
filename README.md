@@ -18,7 +18,6 @@ I will keep updating this repository as I learn new Java concepts.
 
 ## 📂 Repository Structure
 ```text
-📂 Repository Structure
 
 java-practice/
 ├── Basic/
@@ -46,11 +45,9 @@ java-practice/
 ```
 
 📚 Repository Contents
-
-Folder| Programs
-Basic| 2
-Lab Assignments| 15
-Total| 17
+Basic: 2 Java Programs
+Lab Assignments: 15 Java Programs
+Total: 17 Java Programs
 
 🛠️ Technologies Used
 

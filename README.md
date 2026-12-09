@@ -21,8 +21,8 @@ I will keep updating this repository as I learn new Java concepts.
 
 java-practice/
 ├── Basic/
-│   ├── Program1.java
-│   └── Program2.java
+│   ├── Helloworld.java
+│   └── Variables.java
 │
 ├── Lab-Assignments/
 │   ├── Assignment1.java
@@ -43,11 +43,6 @@ java-practice/
 │
 └── README.md
 ```
-
-📚 Repository Contents
-Basic: 2 Java Programs
-Lab Assignments: 15 Java Programs
-Total: 17 Java Programs
 
 🛠️ Technologies Used
 

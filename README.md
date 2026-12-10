@@ -100,9 +100,12 @@ java HelloWorld
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
 
 <img src="https://streak-stats.demolab.com?user=prasadchimkar&theme=tokyonight&hide_border=true" width="95%"/>
 
@@ -119,7 +122,7 @@ java HelloWorld
 ### Second-Year B.Tech Student
 **Computer Engineering**
 
-Java Learner | Problem-Solving Enthusiast
+Java Learner | Aspiring Software Developer
 
 [![GitHub](https://img.shields.io/badge/Visit%20My%20GitHub-181717?style=for-the-badge&logo=github)](https://github.com/prasadchimkar)
 

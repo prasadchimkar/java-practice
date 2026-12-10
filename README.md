@@ -7,9 +7,9 @@
 
 ### My Java learning journey — basics, lab assignments & hands-on programs.
 
-<img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk"/>
-<img src="https://img.shields.io/badge/Repository-java--practice-blue?style=for-the-badge&logo=github"/>
-<img src="https://img.shields.io/badge/Status-Learning-brightgreen?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LANGUAGE-JAVA-orange?style=for-the-badge&logo=openjdk"/>
+<img src="https://img.shields.io/badge/REPOSITORY-JAVA--PRACTICE-blue?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-brightgreen?style=for-the-badge"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-prasadchimkar-181717?style=for-the-badge&logo=github)](https://github.com/prasadchimkar)
 
@@ -23,7 +23,11 @@ Welcome to **java-practice!**
 
 This repository contains my Java programs and practical assignments as I learn and improve my programming skills.
 
-It includes beginner-level Java programs and SE Lab Assignments covering practical programming exercises.
+It includes beginner-level Java programs and **SE Lab Assignments** covering practical programming exercises.
+
+I will continue updating this repository as I learn new concepts and write more programs.
+
+---
 
 ## 📁 Repository Structure
 
@@ -54,23 +58,32 @@ java-practice/
 └── README.md
 ```
 
+---
+
 ## 🧠 What I'm Practicing
 
 ### 🌱 Java Basics
+
 - HelloWorld Program
-- Variables and Data Types
+- Variables
+- Basic Data Types
 
 ### 🧪 SE Lab Assignments
 
 - Multithreading
-- File Handling
-- Banking System
+- File Handling and File Copying
+- Banking System Simulation
 - Temperature Conversion
-- Java AWT
+- Java AWT Applications
 - Calculator Application
 - Quiz Application
+- Diary Entry Application
+
+---
 
 ## 🛠️ How to Run Java Programs
+
+**Requirements:** Java JDK installed.
 
 Check Java installation:
 
@@ -86,26 +99,22 @@ javac HelloWorld.java
 java HelloWorld
 ```
 
+---
+
 ## 🎯 My Learning Goals
 
-- Strengthen Core Java concepts.
-- Improve problem-solving skills.
-- Practice Object-Oriented Programming.
+- Strengthen Core Java fundamentals.
+- Improve logical thinking and problem-solving.
+- Understand Object-Oriented Programming.
 - Learn Data Structures and Algorithms.
 - Build practical Java projects.
+- Maintain consistent coding practice.
 
 ---
 
-## 📊 GitHub Statistics
+## 🔥 GitHub Streak
 
 <div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
 
 <img src="https://streak-stats.demolab.com?user=prasadchimkar&theme=tokyonight&hide_border=true" width="95%"/>
 
@@ -120,14 +129,17 @@ java HelloWorld
 # Prasad Chimkar
 
 ### Second-Year B.Tech Student
+
 **Computer Engineering**
 
 Java Learner | Aspiring Software Developer
 
-[![GitHub](https://img.shields.io/badge/Visit%20My%20GitHub-181717?style=for-the-badge&logo=github)](https://github.com/prasadchimkar)
+Passionate about Coding & Problem Solving.
+
+[![GitHub](https://img.shields.io/badge/VISIT%20MY%20GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/prasadchimkar)
 
 ### 🚀 Learn • Practice • Build • Repeat
 
-<img src="https://komarev.com/ghpvc/?username=prasadchimkar&label=Profile%20Views&color=orange&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=prasadchimkar&label=PROFILE%20VIEWS&color=orange&style=for-the-badge"/>
 
 </div>

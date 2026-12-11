@@ -112,15 +112,6 @@ java HelloWorld
 
 ---
 
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=prasadchimkar&theme=tokyonight&hide_border=true" width="95%"/>
-
-</div>
-
----
 
 ## 👨‍💻 Author
 

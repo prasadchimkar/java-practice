@@ -1,3 +1,13 @@
+
+/*Design and implement a Java program that manages student academic records using OOP principles.
+
+The application should:
+
+1. Store each student's name (String), roll number (int), and marks in multiple subjects (array of integers).
+2. Apply String manipulation methods to format the student name appropriately.
+3. Calculate and display the total and average marks of the student.*/
+
+
 import java.util.Scanner;
 
 class Student {

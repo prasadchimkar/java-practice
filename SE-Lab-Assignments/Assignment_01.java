@@ -1,4 +1,3 @@
-
 /*Design and implement a Java program that manages student academic records using OOP principles.
 
 The application should:

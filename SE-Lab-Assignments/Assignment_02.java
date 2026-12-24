@@ -1,3 +1,16 @@
+
+
+/* Write a menu-driven Java program to implement a banking application. The application should read the customer name, account number, initial balance, rate of interest, contact number, and address.
+
+The application should provide the following methods:
+
+1. createAccount()
+2. deposit()
+3. withdraw()
+4. computeInterest()
+5. displayBalance() */
+
+
 import java.util.Scanner;
 
 class Banking_application {

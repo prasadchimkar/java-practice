@@ -1,5 +1,4 @@
 
-
 /* Write a menu-driven Java program to implement a banking application. The application should read the customer name, account number, initial balance, rate of interest, contact number, and address.
 
 The application should provide the following methods:

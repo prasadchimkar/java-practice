@@ -1,3 +1,5 @@
+/* Create a superclass Employee with properties such as name and salary. Derive two subclasses PermanentEmployee and ContractEmployee that override the method calculateSalary(). Demonstrate polymorphism by calculating salaries for different employee types. */
+
 class Employee {
 
     String name;
